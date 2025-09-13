@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Resume Generator</h2>
+        <form action="/generate" method="post">
+            <label>Name:</label><input type="text" name="name"><br>
+            <label>Email:</label><input type="text" name="email"><br>
+            <label>Phone:</label><input type="text" name="phone"><br>
+            <label>Career Objective:</label><textarea name="objective"></textarea><br>
+            <label>Education:</label><textarea name="education"></textarea><br>
+            <label>Skills:</label><textarea name="skills"></textarea><br>
+            <label>Projects:</label><textarea name="projects"></textarea><br>
+            <label>Achievements:</label><textarea name="achievements"></textarea><br>
+            <button type="submit">Generate PDF</button>
+        </form>
+    </div>
+</body>
+</html>

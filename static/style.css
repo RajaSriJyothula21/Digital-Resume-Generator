@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fcfafb;
+    padding: 20px;
+}
+
+.form-container {
+    background: rgb(208, 233, 238);
+    padding: 20px;
+    width: 400px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.resume {
+    background: rgb(239, 160, 241);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    color: #2c3e50;
+}
